@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Pull generated content from the toolkit repo (mapmyenterprise/mapmyenterprise) into the site.
+// Pull generated content from the toolkit repo (mapmyenterprise/mme) into the site.
 // Runs before `astro build`. Never fails the build because the toolkit is missing or incomplete:
 // it writes fallback pages and warns instead.
 //
-//   MME_TOOLKIT_DIR   path to a checkout of the toolkit repo (default: ../mapmyenterprise)
+//   MME_TOOLKIT_DIR   path to a checkout of the toolkit repo (default: ../mme)
 //
 // Generated (git-ignored) output:
 //   src/content/docs/catalogs/capabilities/*.md   one page per capability catalog
@@ -19,8 +19,8 @@ import { execFileSync } from 'node:child_process';
 import { parse as parseYaml } from 'yaml';
 
 const SITE = resolve(import.meta.dirname, '..');
-const TOOLKIT = resolve(SITE, process.env.MME_TOOLKIT_DIR ?? '../mapmyenterprise');
-const REPO = 'https://github.com/mapmyenterprise/mapmyenterprise';
+const TOOLKIT = resolve(SITE, process.env.MME_TOOLKIT_DIR ?? '../mme');
+const REPO = 'https://github.com/mapmyenterprise/mme';
 const DOCS = join(SITE, 'src/content/docs');
 
 const OUT = {

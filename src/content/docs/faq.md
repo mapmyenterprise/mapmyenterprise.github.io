@@ -45,4 +45,4 @@ Yes. Set `language: de` in `mme.yaml` and talk to the agent in German; names and
 
 ## How do I get help?
 
-Ask in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions). For bugs, open an [issue](https://github.com/mapmyenterprise/mapmyenterprise/issues).
+Ask in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions). For bugs, open an [issue](https://github.com/mapmyenterprise/mme/issues).

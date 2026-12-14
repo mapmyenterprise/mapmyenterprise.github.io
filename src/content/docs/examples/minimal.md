@@ -99,8 +99,8 @@ relations:
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 :::
 

@@ -3,7 +3,7 @@ title: Catalogs
 description: Capability catalogs, question catalogs and occasions. Open content under CC BY-SA 4.0 that anyone can extend.
 ---
 
-Software is the smaller part of /mapmyenterprise. The larger part is content: catalogs that give the agent a good starting point and good questions. All catalogs live in the [`catalogs/`](https://github.com/mapmyenterprise/mapmyenterprise/tree/main/catalogs) folder of the toolkit and are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Software is the smaller part of /mapmyenterprise. The larger part is content: catalogs that give the agent a good starting point and good questions. All catalogs live in the [`catalogs/`](https://github.com/mapmyenterprise/mme/tree/main/catalogs) folder of the toolkit and are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Capability catalogs
 
@@ -17,8 +17,8 @@ The catalogs available in this build are listed in the sidebar under *Capability
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 :::
 

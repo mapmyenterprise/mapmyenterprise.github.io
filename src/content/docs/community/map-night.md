@@ -16,7 +16,7 @@ Map Night is the community's monthly meeting: online, 45 minutes, free, in Engli
 
 ## Dates
 
-Dates and the link are announced in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions) under Announcements, at least two weeks in advance. Watch the repository or subscribe to the [blog feed](/blog/rss.xml) to get them.
+Dates and the link are announced in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions) under Announcements, at least two weeks in advance. Watch the repository or subscribe to the [blog feed](/blog/rss.xml) to get them.
 
 ## Present your map
 

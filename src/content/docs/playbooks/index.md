@@ -5,7 +5,7 @@ description: Ready-made procedures for common occasions such as NIS2 scoping, AI
 
 A playbook tells the agent what to emphasise for an occasion, which extra questions to ask and which outputs to produce. It turns a general survey into a deliverable a client recognises.
 
-Playbooks are Markdown files with a short front matter in [`catalogs/playbooks/`](https://github.com/mapmyenterprise/mapmyenterprise/tree/main/catalogs/playbooks):
+Playbooks are Markdown files with a short front matter in [`catalogs/playbooks/`](https://github.com/mapmyenterprise/mme/tree/main/catalogs/playbooks):
 
 ```markdown
 ---
@@ -30,4 +30,4 @@ The open playbooks cover the basics. They are listed under *Library* in the side
 
 ## Write one
 
-If you run a recurring kind of engagement, a playbook is a good way to share how you do it. Start a thread in [Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions) with an outline, then open a pull request. See [Contribute](/community/contribute/).
+If you run a recurring kind of engagement, a playbook is a good way to share how you do it. Start a thread in [Discussions](https://github.com/mapmyenterprise/mme/discussions) with an outline, then open a pull request. See [Contribute](/community/contribute/).

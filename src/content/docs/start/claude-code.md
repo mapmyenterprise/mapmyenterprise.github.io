@@ -14,18 +14,18 @@ There are two ways to use /mapmyenterprise in Claude Code. Both give you the sam
 
 ## Option A: plugin
 
-The repository [mapmyenterprise/mapmyenterprise](https://github.com/mapmyenterprise/mapmyenterprise) is a plugin marketplace with one plugin. In Claude Code:
+The repository [mapmyenterprise/mme](https://github.com/mapmyenterprise/mme) is a plugin marketplace with one plugin. In Claude Code:
 
 ```sh
-/plugin marketplace add mapmyenterprise/mapmyenterprise
-/plugin install mapmyenterprise@mapmyenterprise
+/plugin marketplace add mapmyenterprise/mme
+/plugin install mapmyenterprise@mme
 ```
 
 Or from a shell, for example to install it for one project only:
 
 ```sh
-claude plugin marketplace add mapmyenterprise/mapmyenterprise
-claude plugin install mapmyenterprise@mapmyenterprise --scope project
+claude plugin marketplace add mapmyenterprise/mme
+claude plugin install mapmyenterprise@mme --scope project
 ```
 
 The plugin contains:
@@ -45,11 +45,11 @@ Use this if you want the skills inside the project repository, for example to sh
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 
-For option B: `node /path/to/mapmyenterprise/dist/mapmyenterprise.mjs setup --agent claude-code`, then `claude mcp add --transport stdio --scope user mapmyenterprise -- node /absolute/path/to/mapmyenterprise/dist/mapmyenterprise.mjs mcp`.
+For option B: `node /path/to/mme/dist/mapmyenterprise.mjs setup --agent claude-code`, then `claude mcp add --transport stdio --scope user mapmyenterprise -- node /absolute/path/to/mme/dist/mapmyenterprise.mjs mcp`.
 :::
 
 ```sh

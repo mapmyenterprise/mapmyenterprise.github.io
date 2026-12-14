@@ -21,7 +21,7 @@ description: How to use the /mapmyenterprise name and the trademarks of others c
 - Using the name or logo in a product name, a company name or a domain.
 - Implying that the project endorses you.
 
-Certification and the partner programme are planned for 2027. Until then, ask in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions).
+Certification and the partner programme are planned for 2027. Until then, ask in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions).
 
 ## How to write the name
 

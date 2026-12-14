@@ -3,7 +3,7 @@ title: Roadmap 2027
 description: What is planned for /mapmyenterprise in 2027, quarter by quarter.
 ---
 
-The roadmap is a plan, not a promise. It changes with what we learn from real maps. Discuss it in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions).
+The roadmap is a plan, not a promise. It changes with what we learn from real maps. Discuss it in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions).
 
 ## Now: v0.1 (December 2026)
 

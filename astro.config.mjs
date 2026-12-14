@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightBlog from 'starlight-blog';
 
-const GITHUB = 'https://github.com/mapmyenterprise/mapmyenterprise';
+const GITHUB = 'https://github.com/mapmyenterprise/mme';
 
 export default defineConfig({
   // Short, stable URLs used in the toolkit README, org profile and announcements.

@@ -7,7 +7,7 @@ SouthGate Inc. is a **fictional** B2B food wholesaler in Vienna and the training
 
 - [Open the SouthGate Map Viewer](/examples/southgate/viewer/)
 - [Read how it was built, day by day](/examples/southgate/five-days/)
-- [Browse the model files](https://github.com/mapmyenterprise/mapmyenterprise/tree/main/examples/southgate)
+- [Browse the model files](https://github.com/mapmyenterprise/mme/tree/main/examples/southgate)
 
 ## At a glance
 
@@ -49,13 +49,13 @@ The full story with the agent's dialogues is on [SouthGate in five days](/exampl
 2. Start an **AI demand forecasting pilot** in February 2027, owned by a category manager.
 3. Keep **personalised recommendations** as an idea until the sales history is consolidated.
 
-The decisions are in the progress log of [`mme.yaml`](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/examples/southgate/mme.yaml), and the initiatives are linked to the capabilities, applications and goals they change.
+The decisions are in the progress log of [`mme.yaml`](https://github.com/mapmyenterprise/mme/blob/main/examples/southgate/mme.yaml), and the initiatives are linked to the capabilities, applications and goals they change.
 
 ## Try it yourself
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-cd mapmyenterprise
+git clone https://github.com/mapmyenterprise/mme
+cd mme
 node dist/mapmyenterprise.mjs status --model examples/southgate
 node dist/mapmyenterprise.mjs gaps   --model examples/southgate
 node dist/mapmyenterprise.mjs export --model examples/southgate --format all

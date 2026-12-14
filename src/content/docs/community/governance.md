@@ -25,4 +25,4 @@ The code is open; the name is protected. See [Brand and trademark](/project/bran
 
 ## Code of conduct
 
-The [code of conduct](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/CODE_OF_CONDUCT.md) applies everywhere. Reports go to the maintainers as described there.
+The [code of conduct](https://github.com/mapmyenterprise/mme/blob/main/CODE_OF_CONDUCT.md) applies everywhere. Reports go to the maintainers as described there.

@@ -11,11 +11,11 @@ The MCP server is called `mapmyenterprise` and speaks stdio. It works on exactly
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 
-In an MCP configuration, start the server with `"command": "node"` and `"args": ["/absolute/path/to/mapmyenterprise/dist/mapmyenterprise.mjs", "mcp"]`.
+In an MCP configuration, start the server with `"command": "node"` and `"args": ["/absolute/path/to/mme/dist/mapmyenterprise.mjs", "mcp"]`.
 :::
 
 ```sh
@@ -79,7 +79,7 @@ args = ["-y", "mapmyenterprise", "mcp"]
 The image runs the MCP server with the model mounted at `/model`. Keep `-i`, because MCP talks over standard input and output:
 
 ```sh
-docker run -i --rm -v "$PWD:/model" ghcr.io/mapmyenterprise/mapmyenterprise
+docker run -i --rm -v "$PWD:/model" ghcr.io/mapmyenterprise/mme
 ```
 
 As an MCP client entry:
@@ -89,7 +89,7 @@ As an MCP client entry:
   "mcpServers": {
     "mapmyenterprise": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "-v", "/absolute/path/to/acme-map:/model", "ghcr.io/mapmyenterprise/mapmyenterprise"]
+      "args": ["run", "-i", "--rm", "-v", "/absolute/path/to/acme-map:/model", "ghcr.io/mapmyenterprise/mme"]
     }
   }
 }

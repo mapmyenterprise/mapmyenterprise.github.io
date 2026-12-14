@@ -82,4 +82,4 @@ One prompt per phase, named `phase-<id>`: `phase-init`, `phase-research`, `phase
 
 ## Generated reference
 
-A reference generated from the source code, with every parameter, is kept in the toolkit repository: [docs/reference/mcp-tools.md](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/docs/reference/mcp-tools.md). It is also shown under *From the toolkit repo* in the sidebar.
+A reference generated from the source code, with every parameter, is kept in the toolkit repository: [docs/reference/mcp-tools.md](https://github.com/mapmyenterprise/mme/blob/main/docs/reference/mcp-tools.md). It is also shown under *From the toolkit repo* in the sidebar.

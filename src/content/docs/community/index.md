@@ -9,8 +9,8 @@ description: Where the /mapmyenterprise community meets, asks, shows and builds.
 
 | Channel | What happens there |
 | --- | --- |
-| [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions) | The central place. Questions and answers, ideas, announcements, maps you want to show. Start here. |
-| [Issues](https://github.com/mapmyenterprise/mapmyenterprise/issues) | Bugs and concrete, agreed changes |
+| [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions) | The central place. Questions and answers, ideas, announcements, maps you want to show. Start here. |
+| [Issues](https://github.com/mapmyenterprise/mme/issues) | Bugs and concrete, agreed changes |
 | [Blog](/blog/) and [RSS](/blog/rss.xml) | Releases, method articles and the series *A company in a week* |
 | [Map Night](/community/map-night/) | 45 minutes online, once a month |
 | Community meetup | Once a year in Vienna, in person |
@@ -26,8 +26,8 @@ We keep one central place on purpose. A question answered in Discussions helps t
 - **Contribute a catalog or playbook** for your industry.
 - **Build** an exporter or integration.
 
-All paths are described in [Contribute](/community/contribute/). Good first tasks are labelled [good first issue](https://github.com/mapmyenterprise/mapmyenterprise/labels/good%20first%20issue).
+All paths are described in [Contribute](/community/contribute/). Good first tasks are labelled [good first issue](https://github.com/mapmyenterprise/mme/labels/good%20first%20issue).
 
 ## Code of conduct
 
-We expect everyone to be kind, patient and constructive. The [code of conduct](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/CODE_OF_CONDUCT.md) applies in all community spaces, online and in person.
+We expect everyone to be kind, patient and constructive. The [code of conduct](https://github.com/mapmyenterprise/mme/blob/main/CODE_OF_CONDUCT.md) applies in all community spaces, online and in person.

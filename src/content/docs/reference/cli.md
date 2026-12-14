@@ -53,4 +53,4 @@ mapmyenterprise export --format all --out ../deliverables/acme
 
 ## Generated reference
 
-A reference generated from the source code, with every parameter, is kept in the toolkit repository: [docs/reference/cli.md](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/docs/reference/cli.md). It is also shown under *From the toolkit repo* in the sidebar.
+A reference generated from the source code, with every parameter, is kept in the toolkit repository: [docs/reference/cli.md](https://github.com/mapmyenterprise/mme/blob/main/docs/reference/cli.md). It is also shown under *From the toolkit repo* in the sidebar.

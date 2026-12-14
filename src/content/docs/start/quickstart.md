@@ -25,8 +25,8 @@ git init
 In **Claude Code**, add the plugin. It brings the skills and starts the MCP server for you:
 
 ```sh
-/plugin marketplace add mapmyenterprise/mapmyenterprise
-/plugin install mapmyenterprise@mapmyenterprise
+/plugin marketplace add mapmyenterprise/mme
+/plugin install mapmyenterprise@mme
 ```
 
 For **any other agent**, let the toolkit copy the skills into your project and print the MCP configuration:
@@ -35,8 +35,8 @@ For **any other agent**, let the toolkit copy the skills into your project and p
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 :::
 

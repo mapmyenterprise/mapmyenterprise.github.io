@@ -13,11 +13,11 @@ The quickest way is the setup command. It copies the skills into the right folde
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 
-In an MCP configuration, start the server with `"command": "node"` and `"args": ["/absolute/path/to/mapmyenterprise/dist/mapmyenterprise.mjs", "mcp"]`.
+In an MCP configuration, start the server with `"command": "node"` and `"args": ["/absolute/path/to/mme/dist/mapmyenterprise.mjs", "mcp"]`.
 :::
 
 ```sh
@@ -31,7 +31,7 @@ Without `--global`, skills go to `.agents/skills/` in the current project. With 
 If you already use the cross-agent `skills` installer, that works too:
 
 ```sh
-npx skills add mapmyenterprise/mapmyenterprise
+npx skills add mapmyenterprise/mme
 ```
 
 ## Add the MCP server

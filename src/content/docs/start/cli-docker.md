@@ -11,8 +11,8 @@ The npm package `mapmyenterprise` contains the command line tool and the MCP ser
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 :::
 
@@ -64,7 +64,7 @@ jobs:
 ## Docker
 
 ```sh
-docker run -i --rm -v "$PWD:/model" ghcr.io/mapmyenterprise/mapmyenterprise
+docker run -i --rm -v "$PWD:/model" ghcr.io/mapmyenterprise/mme
 ```
 
 The container starts the MCP server on the model mounted at `/model`. Use it wherever an MCP client expects a command, see [MCP clients](/start/mcp-clients/).
@@ -72,8 +72,8 @@ The container starts the MCP server on the model mounted at `/model`. Use it whe
 ## From source
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-cd mapmyenterprise
+git clone https://github.com/mapmyenterprise/mme
+cd mme
 node dist/mapmyenterprise.mjs --help
 ```
 

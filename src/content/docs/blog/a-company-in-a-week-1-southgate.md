@@ -52,4 +52,4 @@ And a quick win nobody had planned: manual order capture causes about one in fiv
 
 The whole model, the Map Viewer and the day-by-day walkthrough are public: [SouthGate example](/examples/southgate/). Clone the repository, connect your agent and ask it your own questions.
 
-Next in the series: a real, anonymised map from a pilot. Want yours to be the one? Write to us in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions).
+Next in the series: a real, anonymised map from a pilot. Want yours to be the one? Write to us in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions).

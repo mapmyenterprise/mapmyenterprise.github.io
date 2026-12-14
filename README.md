@@ -1,6 +1,6 @@
 # mapmyenterprise.com
 
-Website and documentation of [/mapmyenterprise](https://github.com/mapmyenterprise/mapmyenterprise), the open, AI-first toolkit to map an enterprise in a week.
+Website and documentation of [/mapmyenterprise](https://github.com/mapmyenterprise/mme), the open, AI-first toolkit to map an enterprise in a week.
 
 Built with [Astro](https://astro.build) and [Starlight](https://starlight.astro.build), deployed to GitHub Pages by GitHub Actions. No cookies, no analytics, no external fonts or CDNs.
 
@@ -18,7 +18,7 @@ node scripts/check-links.mjs   # check internal links in dist/
 
 ### Content from the toolkit
 
-`scripts/sync-toolkit.mjs` pulls generated content from a checkout of the toolkit repository (default `../mapmyenterprise`, override with `MME_TOOLKIT_DIR`):
+`scripts/sync-toolkit.mjs` pulls generated content from a checkout of the toolkit repository (default `../mme`, override with `MME_TOOLKIT_DIR`):
 
 | Source in the toolkit | Generated here (git-ignored) |
 | --- | --- |

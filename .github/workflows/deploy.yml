@@ -27,7 +27,7 @@ jobs:
       - name: Check out the toolkit
         uses: actions/checkout@v7
         with:
-          repository: mapmyenterprise/mapmyenterprise
+          repository: mapmyenterprise/mme
           path: toolkit
 
       - name: Set up Node.js

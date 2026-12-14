@@ -7,7 +7,7 @@ You do not need to write code to make /mapmyenterprise better. The most valuable
 
 ## 1. Show your map
 
-Share an anonymised map in [Show and tell](https://github.com/mapmyenterprise/mapmyenterprise/discussions) or submit it to the [showcase](/community/showcase/). Even a screenshot of the Map Viewer with two sentences on what you learned helps others.
+Share an anonymised map in [Show and tell](https://github.com/mapmyenterprise/mme/discussions) or submit it to the [showcase](/community/showcase/). Even a screenshot of the Map Viewer with two sentences on what you learned helps others.
 
 ## 2. Improve questions, terms and translations
 
@@ -21,8 +21,8 @@ An industry catalog extends the cross-industry catalog with what is specific to 
 The npm package `mapmyenterprise` is published with the first npm release. Until then, clone the repository and use `node dist/mapmyenterprise.mjs` wherever this page says `npx -y mapmyenterprise`:
 
 ```sh
-git clone https://github.com/mapmyenterprise/mapmyenterprise
-node mapmyenterprise/dist/mapmyenterprise.mjs --help
+git clone https://github.com/mapmyenterprise/mme
+node mme/dist/mapmyenterprise.mjs --help
 ```
 :::
 
@@ -49,7 +49,7 @@ Changes to the skill, the schema or the MCP server affect every user. Please ope
 - CI must pass: build, tests, validation of the catalogs and the examples.
 - Code is licensed Apache 2.0, catalogs CC BY-SA 4.0, documentation CC BY 4.0. By contributing you agree your contribution is licensed the same way.
 
-The full guide is in [CONTRIBUTING.md](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/CONTRIBUTING.md).
+The full guide is in [CONTRIBUTING.md](https://github.com/mapmyenterprise/mme/blob/main/CONTRIBUTING.md).
 
 ## This website
 

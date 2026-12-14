@@ -32,6 +32,6 @@ An agent that drafts a model in an hour is only useful if you can trust the resu
 
 ## What is next
 
-We are looking for design partners to map real organisations with the toolkit in the first quarter of 2027. The goal is to show that a company can be mapped in about five days. If that sounds like your next engagement, write to us in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions).
+We are looking for design partners to map real organisations with the toolkit in the first quarter of 2027. The goal is to show that a company can be mapped in about five days. If that sounds like your next engagement, write to us in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions).
 
 Start with the [quickstart](/start/quickstart/), look at the [SouthGate example](/examples/southgate/), and tell us what is missing.

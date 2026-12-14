@@ -29,4 +29,4 @@ The open parts are licensed Apache 2.0 (code), CC BY-SA 4.0 (catalogs) and CC BY
 
 ## Register interest
 
-Tell us what you need in [GitHub Discussions](https://github.com/mapmyenterprise/mapmyenterprise/discussions) (category Ideas), or follow the [blog](/blog/) for announcements. Early design partners help shape the commercial offers.
+Tell us what you need in [GitHub Discussions](https://github.com/mapmyenterprise/mme/discussions) (category Ideas), or follow the [blog](/blog/) for announcements. Early design partners help shape the commercial offers.
