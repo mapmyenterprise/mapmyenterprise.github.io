@@ -24,9 +24,13 @@ Coverage is a score from 0 to 100 per facet, the mean of three parts:
 
 1. **Presence.** Does the facet have at least the minimum number of elements for the occasion's depth? `light` needs 1, `standard` 3, `deep` 5. Fewer counts proportionally.
 2. **Confirmation.** The share of the facet's elements with status `confirmed` or `approved`.
-3. **Connection.** The share of the facet's elements that pass all connection [gap checks](/reference/validation/) that apply to them. A check counts once the model holds an element type that could close it, so an early phase is not marked down for work planned later. Each facet lists the gap codes behind its connection part (`connection_gaps`); the capabilities facet also reports `assessed`, the share of assessed capabilities, which is not part of the score.
+3. **Connection.** The share of the facet's elements that pass all connection [gap checks](/reference/validation/) that apply to them. A check counts once the model holds an element type that could close it, so an early phase is not marked down for work planned later. Each facet lists the gap codes behind its connection part (`connection_gaps`); the capabilities facet also reports `assessed` (the share with an importance score), `assessed_count` and `maturity_missing`, which are not part of the score.
 
 Facets the occasion marks as `none` are left out. The overall score is the mean of the included facets.
+
+Next to it, `draft` is the mean of presence and connection only: how complete the map is as a draft before anyone has confirmed it. An unattended run ends with a high draft and a low overall score; the confirmation round closes the difference.
+
+Coverage can drop when an honest element is added whose links are not known yet, for example an information object without a known master system. That is correct: the gap is now visible and becomes a question. Never leave out a real element or add a guessed link to keep the score up.
 
 ## Reading it
 
