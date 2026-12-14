@@ -1,0 +1,251 @@
+---
+import { Code } from '@astrojs/starlight/components';
+const gh = 'https://github.com/mapmyenterprise/mapmyenterprise';
+const phases = [
+  { id: 'init', name: 'Init', cmd: '/mme-init', text: 'Organisation, size and the occasion that decides how deep each facet goes.' },
+  { id: 'research', name: 'Research', cmd: '/mme-research', text: 'The agent reads website, reports, org charts and lists and saves proposals with sources.' },
+  { id: 'identity', name: 'Identity and experience', cmd: '/mme-identity', text: 'Purpose, goals, customer segments, products and channels, confirmed in conversation.' },
+  { id: 'capabilities', name: 'Capability map', cmd: '/mme-capabilities', text: 'An industry catalog as the starting point, tailored to L1 to L3 and assessed.' },
+  { id: 'organisation', name: 'Organisation', cmd: '/mme-organisation', text: 'Units, roles, partners and who owns which capability.' },
+  { id: 'applications', name: 'Applications and technology', cmd: '/mme-apps', text: 'Import from spreadsheets, CMDB or SSO lists, de-duplicated and mapped to capabilities.' },
+  { id: 'information', name: 'Information', cmd: '/mme-information', text: 'Core data per capability and the system that masters it.' },
+  { id: 'value-streams', name: 'Value streams', cmd: '/mme-value-streams', text: 'Only the three to seven that matter, in stages rather than BPMN.' },
+  { id: 'review', name: 'Review and output', cmd: '/mme-review', text: 'Gap check, coverage per facet, a confirmation round and the exports.' },
+];
+const differences = [
+  ['Survey, not storage', 'The skill runs interviews, reads documents and imports lists. It knows what is still missing and measures coverage per facet.'],
+  ['Business first', 'Capabilities, organisation, value streams and customers rank equal with applications. EDGY-compatible for the human view, the Open Group Exchange Format for the formal one.'],
+  ['Minimal, not complete', '14 element types and 9 relations. Enough for the decisions a mid-sized company makes. Export when you need more.'],
+  ['Provenance on everything', 'Each statement carries a source, a confidence and a status: proposed, confirmed or approved. AI-built models become reviewable.'],
+  ['One model, many views', 'Capability maps, heatmaps, posters, Markdown reports, Open Group Exchange Format files and an AI context pack, all from the same files.'],
+  ['Sovereign', 'Model as code in Git, local or self-hosted. Open schema, no telemetry, no lock-in to an AI vendor.'],
+  ['Content, not just software', 'Capability catalogs, question catalogs and playbooks are the real value. Anyone can extend them.'],
+];
+const open = [
+  ['/mapmyenterprise skill', 'The guided survey: main skill plus one skill per phase', 'Apache 2.0', '/start/quickstart/'],
+  ['mme-core', 'The metamodel as JSON Schema, with documentation', 'Apache 2.0', '/concepts/metamodel/'],
+  ['MCP server', 'Create, link, check, query and export the model from any MCP client', 'Apache 2.0', '/reference/mcp-tools/'],
+  ['Catalogs', 'Capability catalogs per industry, question catalogs, occasions', 'CC BY-SA 4.0', '/catalogs/'],
+  ['Exporters', 'Markdown, CSV, Mermaid, Open Group Exchange Format, AI context pack', 'Apache 2.0', '/reference/exports/'],
+  ['Map Viewer', 'A single HTML file: capability map, heatmaps, gaps, print poster', 'Apache 2.0', '/examples/southgate/'],
+];
+const commercial = [
+  ['Capability Radar', 'Monitoring of maturity, criticality and drift over time on the same model'],
+  ['mme Cloud', 'Hosted team repository with roles, SSO, audit and EU hosting'],
+  ['Partner programme', 'White label, premium catalogs and certification for consultants'],
+  ['Integrations', 'Sync with the EA and IT management tools your clients already use'],
+];
+const yaml = `id: cap-demand-and-supply-planning
+type: capability
+name: Demand and Supply Planning
+parent: cap-supply-chain-and-logistics
+level: 2
+assessment:
+  maturity: 2
+  importance: 5
+  criticality: high
+  note: Each category manager forecasts in their own Excel workbook.
+provenance:
+  status: confirmed
+  confidence: high
+  source: Capability workshop with heads of department, 2026-12-08
+  by: human
+relations:
+  - type: contributes_to
+    target: goal-reduce-food-waste
+  - type: accesses
+    target: info-sales-history
+    mode: read`;
+---
+<div class="landing not-content">
+  <section class="problem">
+    <h2>Enterprise architecture fails at effort, not method</h2>
+    <div class="two">
+      <p>
+        Mid-sized companies rarely lack a method. They lack the time. Repository tools cost five to six figures a year,
+        modelling needs specialists, and the model goes stale the week the project ends.
+      </p>
+      <div>
+        <p>AI changes the economics:</p>
+        <ul>
+          <li>Capture by conversation and by reading the documents you already have.</li>
+          <li>Maintain by agent, with every change as a reviewable diff.</li>
+          <li>Analyse by asking questions in plain language.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>Nine phases, one model in Git</h2>
+    <p class="lead">
+      Run <code>/mapmyenterprise</code> and the agent leads you through nine phases. Each phase can be called on its own,
+      interrupted and resumed. Progress lives in the model folder, so a colleague or another agent can pick up where you stopped.
+    </p>
+    <ol class="route">
+      {phases.map((p) => (
+        <li>
+          <a href={`/method/${p.id}/`}>
+            <span class="name">{p.name}</span>
+            <code>{p.cmd}</code>
+            <span class="text">{p.text}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+    <div class="rules">
+      <p>Three rules hold in every phase:</p>
+      <ul>
+        <li>The agent proposes, a person confirms.</li>
+        <li>It only asks what the documents cannot tell it.</li>
+        <li>Every statement gets a source and a confidence.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="diff">
+    <h2>What makes it different</h2>
+    <p class="lead">
+      Open tools already handle the notation, the document or the repository. None answers the question a mid-sized company actually
+      asks: how do we get a complete, reliable picture of ourselves in a short time?
+    </p>
+    <dl>
+      {differences.map(([t, d]) => (<div><dt>{t}</dt><dd>{d}</dd></div>))}
+    </dl>
+  </section>
+
+  <section class="toolbox">
+    <h2>The toolbox</h2>
+    <p class="lead">Everything you need to map an enterprise yourself is open. Running it continuously, in a team or for many clients is where the paid offers come in.</p>
+    <table>
+      <caption>Open building blocks, available today</caption>
+      <thead><tr><th scope="col">Building block</th><th scope="col">What it does</th><th scope="col">Licence</th></tr></thead>
+      <tbody>
+        {open.map(([n, d, l, href]) => (<tr><th scope="row"><a href={href}>{n}</a></th><td>{d}</td><td class="lic">{l}</td></tr>))}
+      </tbody>
+    </table>
+    <table class="later">
+      <caption>Commercial offers, planned for 2027</caption>
+      <thead><tr><th scope="col">Offer</th><th scope="col">What it adds</th></tr></thead>
+      <tbody>
+        {commercial.map(([n, d]) => (<tr><th scope="row">{n}</th><td>{d}</td></tr>))}
+      </tbody>
+    </table>
+    <p class="note">Interested in a commercial offer or the partner programme? <a href={`${gh}/discussions`}>Tell us in GitHub Discussions</a> or read <a href="/project/open-core/">how open core works here</a>.</p>
+  </section>
+
+  <section class="example">
+    <div>
+      <h2>See it on a company</h2>
+      <p>
+        SouthGate Inc. is a fictional B2B food wholesaler in Vienna: about 240 employees, more than 500 products from 12 countries,
+        a web shop, an app and a cold chain. The CEO wants to know where AI pays off first. We mapped it in five days with the toolkit
+        and published every file: 163 elements, 305 relations, every one with its source.
+      </p>
+      <p>Every element is one YAML file. The provenance block shows who said what, and how sure they were.</p>
+      <div class="actions">
+        <a class="primary" href="/examples/southgate/">Read the walkthrough</a>
+        <a class="secondary" href="/examples/southgate/viewer/">Open the Map Viewer</a>
+      </div>
+    </div>
+    <div class="file">
+      <p class="path">examples/southgate/elements/capability/cap-demand-and-supply-planning.yaml</p>
+      <Code lang="yaml" code={yaml} />
+    </div>
+  </section>
+
+  <section class="community">
+    <h2>Built in the open, with the people who use it</h2>
+    <p class="lead">The community grows around content. Contributing a capability catalog for your industry is easier, and more useful, than a pull request on a server.</p>
+    <div class="paths">
+      <div>
+        <h3><a href={`${gh}/discussions`}>GitHub Discussions</a></h3>
+        <p>Questions, ideas, maps you want to show. The central place for everything.</p>
+      </div>
+      <div>
+        <h3><a href="/community/map-night/">Map Night</a></h3>
+        <p>45 minutes online, once a month: we map a company live and present a community map.</p>
+      </div>
+      <div>
+        <h3><a href="/community/contribute/">Contribute</a></h3>
+        <p>From sharing your map to an industry catalog, an exporter or a core change.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+  .landing { max-width: 67.5rem; }
+  section { padding-block: 2.75rem; border-top: 1px solid var(--sl-color-hairline); }
+  h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 1rem; color: var(--sl-color-white); }
+  h3 { font-size: 1.05rem; margin: 0 0 0.35rem; }
+  p, li, dd { line-height: 1.6; color: var(--sl-color-gray-2); }
+  .lead { max-width: 46rem; margin: 0 0 1.75rem; }
+  .two { display: grid; gap: 1.5rem 3rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 50rem) { .two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .two p { margin: 0; }
+  ul { margin: 0.5rem 0 0; padding-left: 1.1rem; }
+  li + li { margin-top: 0.25rem; }
+  p { margin: 0 0 0.9rem; }
+  a { color: var(--sl-color-text-accent); }
+  .route a, .actions a { color: inherit; }
+
+  /* Phases as a survey traverse: stations on a line. */
+  .route { list-style: none; padding: 0; margin: 0; counter-reset: phase; display: grid; gap: 0; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 50rem) { .route { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .route li { counter-increment: phase; position: relative; margin: 0; }
+  .route a {
+    display: grid; gap: 0.2rem; align-content: start;
+    padding: 0.9rem 1rem 1.1rem 3rem;
+    height: 100%;
+    text-decoration: none;
+    border-left: 2px solid var(--mme-grid);
+    color: inherit;
+  }
+  .route a::before {
+    content: counter(phase);
+    position: absolute; left: 0.85rem; top: 0.85rem;
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: var(--sl-font-mono); font-size: 0.75rem; font-weight: 600;
+    background: var(--sl-color-black); color: var(--mme-ochre);
+    border: 1.5px solid var(--mme-ochre);
+  }
+  .route a:hover { background: var(--sl-color-gray-6); border-left-color: var(--mme-ochre); }
+  .route .name { font-weight: 600; color: var(--sl-color-white); }
+  .route code { font-size: 0.78rem; color: var(--mme-blue); background: none; padding: 0; }
+  .route .text { font-size: 0.9rem; line-height: 1.5; color: var(--sl-color-gray-3); }
+  .rules { margin-top: 1.5rem; padding: 1rem 1.25rem; background: var(--sl-color-gray-6); border-radius: 2px; max-width: 46rem; }
+  .rules p { margin: 0; font-weight: 600; color: var(--sl-color-white); }
+
+  dl { display: grid; gap: 1.25rem 3rem; grid-template-columns: minmax(0, 1fr); margin: 0; }
+  @media (min-width: 50rem) { dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  dl > div { border-left: 2px solid var(--mme-green); padding-left: 1rem; }
+  dt { font-weight: 600; color: var(--sl-color-white); }
+  dd { margin: 0.2rem 0 0; font-size: 0.95rem; }
+
+  table { width: 100%; border-collapse: collapse; margin: 0 0 1.75rem; font-size: 0.93rem; display: table; }
+  caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; color: var(--sl-color-white); }
+  th, td { text-align: left; padding: 0.55rem 0.75rem 0.55rem 0; border-bottom: 1px solid var(--sl-color-hairline); vertical-align: top; }
+  thead th { font-size: 0.8rem; font-weight: 500; color: var(--sl-color-gray-3); }
+  tbody th { font-weight: 600; white-space: nowrap; }
+  td { color: var(--sl-color-gray-2); }
+  .lic { white-space: nowrap; font-family: var(--sl-font-mono); font-size: 0.8rem; }
+  .later tbody th { color: var(--sl-color-gray-2); }
+  .note { font-size: 0.95rem; }
+
+  .example { display: grid; gap: 2rem 3rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+  @media (min-width: 56rem) { .example { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+  .example p { max-width: 34rem; }
+  .file .path { margin: 0 0 0.35rem; font-family: var(--sl-font-mono); font-size: 0.78rem; color: var(--sl-color-gray-3); }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+  .actions a { display: inline-block; padding: 0.55rem 1rem; border-radius: 4px; font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+  .actions .primary { background: var(--sl-color-accent); color: var(--sl-color-black); }
+  :global([data-theme='light']) .actions .primary { color: #fff; }
+  .actions .secondary { border: 1px solid var(--sl-color-gray-4); color: var(--sl-color-white); }
+  .actions .secondary:hover { border-color: var(--sl-color-accent); color: var(--sl-color-accent); }
+
+  .paths { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 50rem) { .paths { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .paths p { margin: 0; font-size: 0.95rem; }
+</style>

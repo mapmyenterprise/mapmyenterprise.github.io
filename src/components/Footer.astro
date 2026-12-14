@@ -1,0 +1,34 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+const gh = 'https://github.com/mapmyenterprise/mapmyenterprise';
+---
+<Default><slot /></Default>
+<div class="mme-footer">
+  <nav aria-label="Site links">
+    <a href={gh}>GitHub</a>
+    <a href={`${gh}/discussions`}>Discussions</a>
+    <a href="/blog/rss.xml">RSS</a>
+    <a href="/community/">Community</a>
+    <a href="/project/licences/">Licences</a>
+    <a href="/project/imprint/">Imprint</a>
+    <a href="/project/privacy/">Privacy</a>
+  </nav>
+  <p>
+    Code under Apache 2.0, catalogs under CC BY-SA 4.0, documentation under CC BY 4.0.
+    ArchiMate® and TOGAF® are registered trademarks of The Open Group. /mapmyenterprise is not affiliated with
+    The Open Group or Intersection Group (EDGY).
+  </p>
+</div>
+<style>
+  .mme-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    font-size: var(--sl-text-xs);
+    color: var(--sl-color-gray-3);
+  }
+  nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-bottom: 0.6rem; }
+  nav a { color: var(--sl-color-gray-2); text-decoration: none; }
+  nav a:hover { color: var(--sl-color-accent); text-decoration: underline; }
+  p { margin: 0; max-width: 70ch; line-height: 1.5; }
+</style>

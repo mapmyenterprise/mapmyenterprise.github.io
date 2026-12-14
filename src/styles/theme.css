@@ -1,0 +1,93 @@
+/* /mapmyenterprise theme: survey paper, slate ink, cadastral blue, contour green, ochre heat. */
+:root {
+  --sl-font: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sl-font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --mme-blue: #6fa8d6;
+  --mme-green: #7fbf9c;
+  --mme-ochre: #e0b25a;
+  --mme-grid: #24393f;
+  --mme-tile: #172a2f;
+  --mme-heat-1: #1d3a3a;
+  --mme-heat-2: #2f5b4c;
+  --mme-heat-3: #4d7f58;
+  --mme-heat-4: #9b9447;
+  --mme-heat-5: #c99a3c;
+
+  /* Asides (note) in the survey blue */
+  --sl-color-blue-low: #12324a;
+  --sl-color-blue: #6fa8d6;
+  --sl-color-blue-high: #cfe3f3;
+
+  /* Dark mode (Starlight default) */
+  --sl-color-accent-low: #12324a;
+  --sl-color-accent: #6fa8d6;
+  --sl-color-accent-high: #cfe3f3;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #e4ebea;
+  --sl-color-gray-2: #c5d1d2;
+  --sl-color-gray-3: #93a5a8;
+  --sl-color-gray-4: #5e7378;
+  --sl-color-gray-5: #2c4147;
+  --sl-color-gray-6: #1b2d32;
+  --sl-color-black: #0f1d21;
+}
+
+:root[data-theme='light'] {
+  --mme-blue: #1d5c8c;
+  --mme-green: #3e7b5a;
+  --mme-ochre: #b9862a;
+  --mme-grid: #cdd6d0;
+  --mme-tile: #fbfcfa;
+  --mme-heat-1: #e6eee7;
+  --mme-heat-2: #cfe0cf;
+  --mme-heat-3: #a8c9a8;
+  --mme-heat-4: #e8d39b;
+  --mme-heat-5: #d9a441;
+
+  --sl-color-blue-low: #dce9f3;
+  --sl-color-blue: #1d5c8c;
+  --sl-color-blue-high: #123b5c;
+
+  --sl-color-accent-low: #d8e6f1;
+  --sl-color-accent: #1d5c8c;
+  --sl-color-accent-high: #123b5c;
+  --sl-color-white: #14262b;
+  --sl-color-gray-1: #1e3238;
+  --sl-color-gray-2: #34474b;
+  --sl-color-gray-3: #55686a;
+  --sl-color-gray-4: #8a9893;
+  --sl-color-gray-5: #c9d2cd;
+  --sl-color-gray-6: #e2e8e4;
+  --sl-color-gray-7: #edf1ee;
+  --sl-color-black: #f4f6f3;
+}
+
+/* Wordmark: the slash command is the brand. */
+.site-title {
+  font-family: var(--sl-font-mono);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  font-size: 1.05rem;
+}
+
+/* Headings: sans, tight, no decoration. */
+.sl-markdown-content :is(h1, h2, h3) { letter-spacing: -0.012em; }
+h1#_top { letter-spacing: -0.02em; }
+
+/* Code reads like a terminal on survey paper. */
+.sl-markdown-content code:not(pre code) {
+  font-size: 0.875em;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+
+/* Tables are a primary structure in these docs. */
+.sl-markdown-content table { font-size: 0.92rem; }
+.sl-markdown-content th { white-space: nowrap; }
+
+/* Visible keyboard focus everywhere. */
+:focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 2px;
+}
