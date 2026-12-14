@@ -24,7 +24,7 @@ Coverage is a score from 0 to 100 per facet, the mean of three parts:
 
 1. **Presence.** Does the facet have at least the minimum number of elements for the occasion's depth? `light` needs 1, `standard` 3, `deep` 5. Fewer counts proportionally.
 2. **Confirmation.** The share of the facet's elements with status `confirmed` or `approved`.
-3. **Connection.** The share of the facet's elements that pass all [gap checks](/reference/validation/) that apply to them.
+3. **Connection.** The share of the facet's elements that pass all connection [gap checks](/reference/validation/) that apply to them. A check counts once the model holds an element type that could close it, so an early phase is not marked down for work planned later. Each facet lists the gap codes behind its connection part (`connection_gaps`); the capabilities facet also reports `assessed`, the share of assessed capabilities, which is not part of the score.
 
 Facets the occasion marks as `none` are left out. The overall score is the mean of the included facets.
 

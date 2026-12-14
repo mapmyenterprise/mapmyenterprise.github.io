@@ -25,7 +25,7 @@ An error means the model is broken. `mapmyenterprise validate` exits with code 1
 
 | Code | Rule |
 | --- | --- |
-| `W001` | Duplicate relation |
+| `W001` | Duplicate relation: one relation per type and target; for `accesses` the mode states the strongest access |
 | `W002` | Two elements of the same type have the same name |
 | `W003` | `mode` set on a relation that is not `accesses` |
 | `W004` | `owner` refers to an unknown element id |
@@ -35,17 +35,21 @@ An error means the model is broken. `mapmyenterprise validate` exits with code 1
 | Code | Severity | Check |
 | --- | --- | --- |
 | `G01` | warning | Leaf capability without a supporting application or technology |
-| `G02` | warning | Application without an owner (`owner` field or incoming `responsible_for`) |
+| `G02` | warning | Application without a business owner (`owner` field, or incoming `responsible_for` from an org unit or role; a vendor does not count) |
 | `G03` | warning | Information object without a master system |
 | `G04` | warning | Level-1 capability without a responsible unit, role or partner |
-| `G05` | info | Capability not assessed |
+| `G05` | info | Capability not assessed: importance missing, or importance 3 or more and maturity missing |
 | `G06` | info | Goal or outcome without anything contributing to it |
 | `G07` | info | Value stream without stages or without used capabilities |
 | `G08` | info | Element still `proposed` |
 | `G09` | info | Application without `disposition` or `lifecycle` |
 | `G10` | info | Product without an enabling capability |
-| `G11` | warning | Element without any relation, parent or child (purpose goals excepted) |
-| `G12` | warning | `proposed` element with `confidence: low` |
+| `G11` | info | Element without any relation, parent or child (purpose goals excepted). Never add placeholder relations to silence it. |
+| `G12` | warning | `proposed` element with `confidence: low` (catalog capabilities excepted) |
 | `G13` | warning | Capability with importance minus maturity of 2 or more and high criticality |
+| `G14` | info | Capability with more than one responsible owner |
+| `G15` | info | Element with outgoing relations proposed with `confidence: low` |
+| `G16` | warning | Information object with more than one master system (a known conflict) |
+| `G17` | info | Information object without a data owner |
 
-Gaps feed the *connection* part of [coverage](/concepts/coverage/). Not every gap must be closed: a capability can be consciously manual. Record the decision in the element's description or in the progress log.
+Connection gaps (all except G05, G08 and G12–G17) feed the *connection* part of [coverage](/concepts/coverage/), once the model holds an element type that could close them. `mme_gaps` also returns `caveats` for checks that cannot be evaluated yet, for example G13 while maturity or criticality is missing. Not every gap must be closed: a capability can be consciously manual. Record the decision in the element's description or in the progress log.
