@@ -17,7 +17,7 @@ git clone https://github.com/mapmyenterprise/mme
 node mme/dist/mapmyenterprise.mjs --help
 ```
 
-In an MCP configuration, start the server with `"command": "node"` and `"args": ["/absolute/path/to/mme/dist/mapmyenterprise.mjs", "mcp"]`.
+In an MCP configuration, start the server with `"command": "node"` and `"args": ["/absolute/path/to/mme/dist/mapmyenterprise.mjs", "mcp"]`. `setup` run from the clone prints this configuration with the path of your clone already filled in.
 :::
 
 ```sh

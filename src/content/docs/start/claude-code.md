@@ -49,7 +49,7 @@ git clone https://github.com/mapmyenterprise/mme
 node mme/dist/mapmyenterprise.mjs --help
 ```
 
-For option B: `node /path/to/mme/dist/mapmyenterprise.mjs setup --agent claude-code`, then `claude mcp add --transport stdio --scope user mapmyenterprise -- node /absolute/path/to/mme/dist/mapmyenterprise.mjs mcp`.
+For option B: `node /path/to/mme/dist/mapmyenterprise.mjs setup --agent claude-code`, then `claude mcp add --transport stdio --scope user mapmyenterprise -- node /absolute/path/to/mme/dist/mapmyenterprise.mjs mcp`. `setup` prints that `claude mcp add` line with the path of your clone already filled in.
 :::
 
 ```sh
