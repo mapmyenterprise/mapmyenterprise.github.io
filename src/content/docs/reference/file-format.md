@@ -15,7 +15,9 @@ acme-map/
 │   ├── capability/cap-order-management.yaml
 │   ├── application/app-erp.yaml
 │   └── …                       # one folder per element type
+├── open-questions.md           # optional: questions for people and their answers
 ├── sources/                    # optional: documents the agent read
+├── survey/                     # optional: answers from the survey page; usually git-ignored
 └── exports/                    # generated; usually git-ignored
 ```
 

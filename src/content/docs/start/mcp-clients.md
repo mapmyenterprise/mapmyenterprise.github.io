@@ -3,7 +3,7 @@ title: MCP clients
 description: Configuration snippets for the mapmyenterprise MCP server in every common MCP client, plus Docker.
 ---
 
-The MCP server is called `mapmyenterprise` and speaks stdio. It works on exactly one model folder and offers [18 tools](/reference/mcp-tools/), three resources and one prompt per phase.
+The MCP server is called `mapmyenterprise` and speaks stdio. It works on exactly one model folder and offers [19 tools](/reference/mcp-tools/), three resources and one prompt per phase.
 
 ## The command
 

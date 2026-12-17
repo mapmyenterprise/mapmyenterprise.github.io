@@ -79,6 +79,7 @@ export default defineConfig({
             { label: 'Other agents', slug: 'start/other-agents' },
             { label: 'MCP clients', slug: 'start/mcp-clients' },
             { label: 'CLI and Docker', slug: 'start/cli-docker' },
+            { label: 'Survey page', slug: 'start/survey' },
           ],
         },
         {

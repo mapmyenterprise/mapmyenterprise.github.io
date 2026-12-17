@@ -1,6 +1,6 @@
 ---
 title: MCP tools
-description: Reference for the 18 tools, 3 resources and per-phase prompts of the mapmyenterprise MCP server.
+description: Reference for the 19 tools, 3 resources and per-phase prompts of the mapmyenterprise MCP server.
 ---
 
 The server is called `mapmyenterprise`, uses the stdio transport and works on one model folder (see [MCP clients](/start/mcp-clients/) for how the folder is chosen). All tools return JSON as text. Tools that change the model write YAML files immediately and return the changed ids plus validation errors for those elements.
@@ -10,8 +10,8 @@ The server is called `mapmyenterprise`, uses the stdio transport and works on on
 | Tool | Input | Result |
 | --- | --- | --- |
 | `mme_init` | `organisation` {`name`, `industry?`, `size?`, `country?`, `website?`, `markets?`, `source?`, `confidence?`}, `engagement?` {sponsor, decisions, deadline, scope, confirmers, interviewees}, `occasion?`, `name?`, `language?`, `catalogs?`, `overwrite?` | Creates `mme.yaml` and `elements/` with init `in_progress`. Refuses if `mme.yaml` exists unless `overwrite: true`. |
-| `mme_status` | none | Manifest, counts per type and status, coverage per facet, top 10 gaps, phase progress, suggested next phase. In a folder without a map: `initialised: false`. |
-| `mme_progress` | `phase?`, `phase_status?` (`not_started`, `in_progress`, `ready_for_review`, `done`, `skipped`), `answered?`, `partly_answered?` (id → what is missing), `note?`, `engagement?`, `organisation?`, `open_questions?` (list of {`phase`, `text`, `to?`, `why?`}) | Updated progress, engagement and organisation facts; `recent_log` (last three entries) and `log_entries`; ids of added open questions. Open questions are appended to `open-questions.md` under their phase, numbered INIT-1, RES-1, … |
+| `mme_status` | none | Manifest, counts per type and status, coverage per facet, top 10 gaps, phase progress, suggested next phase. With an `open-questions.md`: `open_questions` {`open`, `answers_to_work_in`}, the answers people gave that are not in the map yet. In a folder without a map: `initialised: false`. |
+| `mme_progress` | `phase?`, `phase_status?` (`not_started`, `in_progress`, `ready_for_review`, `done`, `skipped`), `answered?`, `partly_answered?` (id → what is missing), `note?`, `engagement?`, `organisation?`, `open_questions?` (list of {`phase`, `text`, `to?`, `why?`, `proposal?`, `options?`}) | Updated progress, engagement and organisation facts; `recent_log` (last three entries) and `log_entries`; ids of added open questions. Open questions are appended to `open-questions.md` under their phase, numbered INIT-1, RES-1, …; a `proposal` is offered on the survey page for one-click agreement. |
 
 ## Elements and relations
 
@@ -33,7 +33,7 @@ The server is called `mapmyenterprise`, uses the stdio transport and works on on
 | `mme_validate` | none | `{ valid, errors[], warnings[] }`, see [codes](/reference/validation/) |
 | `mme_gaps` | `codes?`, `facet?`, `severity?` | Gaps `{code, severity, element, message}` and coverage per facet |
 | `mme_impact` | `id`, `depth?` (default 3) | Elements reachable through relations and hierarchy, upstream and downstream, grouped by type |
-| `mme_next_questions` | `phase?` (default: the current phase), `limit?` (default 5) | Open questions for the phase, filtered by occasion depth and answered questions. A question is skipped by `skip_if_exists` only when a matching element is confirmed; otherwise it stays open with the `proposals` to confirm. |
+| `mme_next_questions` | `phase?` (default: the current phase), `limit?` (default 5) | Open questions for the phase, filtered by occasion depth and answered questions. A question is skipped by `skip_if_exists` only when a matching element is confirmed; otherwise it stays open with the `proposals` to confirm. A question answered on the survey page comes with `recorded_answers` and is not to be asked again. |
 
 ## Catalogs, import and export
 
@@ -42,6 +42,12 @@ The server is called `mapmyenterprise`, uses the stdio transport and works on on
 | `mme_catalog` | `action`: `list`, `show`, `apply` or `playbook`; `catalog?` (catalog or playbook id); `include?` (capability ids of any level, with their subtrees); `parents?` (catalog id → capability in the model to place it under); `max_level?` (default 2) | A list, a tree, the created capabilities, or the occasion's playbook. Applied capabilities are `proposed`, `confidence: low`, with source `catalog:<id>@<version>` and a `catalog_ref`. Existing ids are skipped; `unplaced` lists `parents` entries that could not be placed. |
 | `mme_import` | `type` (default `application`), `csv` (text) or `path`, `mapping?` {column: field}, `dry_run?` (default `true`) | A plan or a result: create, update (matched by id, name or alias, ignoring case and punctuation) or skip |
 | `mme_export` | `formats`: list of `markdown`, `context`, `archimate`, `csv`, `mermaid`, `html` or `all`; `out?` (default `<model>/exports`) | Paths of the written files. See [Exports](/reference/exports/). |
+
+## Survey page
+
+| Tool | Input | Result |
+| --- | --- | --- |
+| `mme_survey` | `action`: `open`, `page`, `answers`, `import` or `close`; `phase?`, `to?`, `only?` (`questions`, `ratings`), `include?` (capability ids with their subtrees), `max_level?` (default 2), `all?`, `proposals?` (list of {`id`, `proposal?`, `options?`} for questions already in `open-questions.md`), `file?`, `by?`, `dry_run?` (default `true`) | `open`: the address of the page on this computer. `page`: the path of one HTML file to send. `answers`: how far the person is. `import`: a plan or a result; ratings are written, answers recorded in `open-questions.md` for the agent to work in. See [Survey page](/start/survey/). |
 
 ## Resources
 

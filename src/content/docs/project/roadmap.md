@@ -9,7 +9,8 @@ The roadmap is a plan, not a promise. It changes with what we learn from real ma
 
 - `mme-core` v0.1 as JSON Schema with specification
 - The `/mapmyenterprise` skill with nine phase skills
-- The MCP server with 18 tools, and the CLI
+- The MCP server with 19 tools, and the CLI
+- The [survey page](/start/survey/) for people without an AI agent
 - Cross-industry catalog, first industry catalogs, question catalogs for all phases
 - Exporters: Map Viewer, Markdown, AI context pack, Open Group Exchange Format, CSV, Mermaid
 - The SouthGate example and this website

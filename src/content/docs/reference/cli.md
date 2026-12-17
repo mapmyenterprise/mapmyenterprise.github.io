@@ -14,6 +14,8 @@ mapmyenterprise validate [--model dir] [--json]
 mapmyenterprise gaps [--model dir] [--json]
 mapmyenterprise catalog list | show <id> | apply <id> [--max-level 2] [--include cap-a,cap-b]
 mapmyenterprise import <file.csv> [--type application] [--map "Column=field"...] [--source <text>] [--apply]
+mapmyenterprise survey [--phase <id>] [--to <role>] [--only questions|ratings] [--include cap-a,cap-b] [--all] [--port 4747]
+mapmyenterprise survey page [--out file.html] | import [answers.json] [--by <role>] [--apply]
 mapmyenterprise export [--format all|markdown,context,archimate,csv,mermaid,html] [--out dir]
 mapmyenterprise mcp [--model dir]
 mapmyenterprise setup [--agent claude-code|codex|cursor|copilot|gemini|all] [--global] [--dry-run]
@@ -28,6 +30,7 @@ mapmyenterprise --version | --help
 | `gaps` | Gap checks `G01` to `G13` and coverage |
 | `catalog` | Lists, shows or applies capability catalogs |
 | `import` | Imports a CSV. Dry run by default; `--apply` writes. `--map` maps a column to a field (`ignore` drops it), `--source` sets the provenance source. |
+| `survey` | Opens the [survey page](/start/survey/) on this computer; `page` writes it as one HTML file to send; `import` brings answers back (dry run by default, `--apply` writes) |
 | `export` | Writes exports to `exports/` or `--out` (relative to the model folder). `--format` takes a comma-separated list or `all`. |
 | `mcp` | Starts the MCP server on stdio |
 | `setup` | Copies the skills to the agent's skill folder (default agent `claude-code`) and prints the MCP configuration |
@@ -46,6 +49,10 @@ mapmyenterprise import sources/apps.csv --type application \
   --map "System=name" --map "Manufacturer=vendor" --map "Responsible=owner"
 mapmyenterprise import sources/apps.csv --type application \
   --map "System=name" --map "Manufacturer=vendor" --map "Responsible=owner" --apply
+
+# Let the head of sales rate the sales capabilities, then bring the ratings in
+mapmyenterprise survey page --only ratings --include cap-sales --out sales.html
+mapmyenterprise survey import sales-answers.json --apply
 
 # Everything for the steering committee
 mapmyenterprise export --format all --out ../deliverables/acme
