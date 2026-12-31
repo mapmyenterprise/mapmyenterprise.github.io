@@ -16,6 +16,10 @@ export default defineConfig({
     '/roadmap': '/project/roadmap/',
     '/brand': '/project/brand/',
     '/southgate': '/examples/southgate/viewer/',
+    // Beam EA's website moved with its repository (beam -> beam-ea) on 2026-12-31.
+    '/beam': 'https://mapmyenterprise.github.io/beam-ea/',
+    '/beam/de': 'https://mapmyenterprise.github.io/beam-ea/de/',
+    '/beam/app': 'https://mapmyenterprise.github.io/beam-ea/app/',
   },
   site: 'https://mapmyenterprise.com',
   base: '/',
